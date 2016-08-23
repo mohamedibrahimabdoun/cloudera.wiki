@@ -1,7 +1,7 @@
 Welcome to the cloudera wiki!
 
 
-1. Import data from a MySQL database into HDFS using Sqoop.  
+1. [[Import data from a MySQL database into HDFS using Sqoop]].  
    * List the tables in the  Loudacre database.  
    * Use Sqoop to import the  accounts table in the  loudacre database and save it in HDFS under  /loudacre. 
    * Importing Incremental Updates.  
